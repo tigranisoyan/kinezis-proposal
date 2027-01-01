@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Կայքի առաջարկ՝ Կինեզիս բժշկական կենտրոն</title>
+<meta name="description" content="Կայքի առաջարկ բժշկական կենտրոնի համար։ Պաշտոնական կայք չէ։">
+<meta property="og:title" content="Կայքի առաջարկ՝ Կինեզիս բժշկական կենտրոն">
+<meta property="og:description" content="Պաշտոնական կայք չէ։">
+<meta property="og:image" content="photos/building.jpg">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%232b4ba0%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2745%27%20font-size%3D%2736%27%20font-weight%3D%27700%27%20font-family%3D%27Arial%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wdth,wght@75..100,300..800&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html { scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; } button, input, select { font: inherit; color: inherit; } button, summary { cursor: pointer; }
+h1, h2, h3 { text-wrap: balance; } ul, ol { list-style: none; padding: 0; }
+.acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+.draft { font-size: .875rem; line-height: 1.45; padding: .6rem 0; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+:root { --blue: #2746a0; --ink: #16203a; --bone: #e9edf6; --grey: #515b72; --rail: clamp(3.2rem, 15vw, 15rem); }
+body { font: 400 1.0625rem/1.65 "Noto Sans Armenian", sans-serif; color: var(--ink); background: #fff; }
+:focus-visible { outline: 3px solid #d2482f; outline-offset: 3px; }
+.wrap { width: min(76rem, 100% - 2.5rem); margin-inline: auto; }
+.draft { background: var(--ink); color: #fff; }
+.top { border-bottom: 1px solid #d5dbe9; } .top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .8rem 0; }
+.name { text-decoration: none; display: grid; font-weight: 800; font-size: 1.35rem; line-height: 1.15; } .name small { font-weight: 600; font-size: .78rem; background: var(--blue); color: #fff; padding: .2rem .5rem; margin-top: .25rem; }
+.top a[href^=tel] { text-decoration: none; font-weight: 700; padding: .5rem 0; white-space: nowrap; }
+main { position: relative; overflow: clip; }
+#spine { position: absolute; top: 0; left: max(1.25rem, calc((100vw - 76rem) / 2)); width: var(--rail); height: 100%; pointer-events: none; z-index: 1; }
+#spine rect { fill: #fff; stroke: var(--blue); stroke-width: 3; }
+section > .wrap { padding-left: calc(var(--rail) + clamp(1rem, 4vw, 4rem)); }
+.hero .wrap { padding-top: clamp(2.5rem, 7vw, 5.5rem); padding-bottom: clamp(2rem, 5vw, 4rem); }
+h1 { font-weight: 800; font-size: clamp(3rem, 9vw, 7.5rem); line-height: .95; letter-spacing: -.03em; }
+.hero p { font-size: clamp(1.15rem, 2vw, 1.4rem); max-width: 34ch; margin: 1.5rem 0 2rem; }
+.btn { display: inline-flex; align-items: center; min-height: 3.1rem; padding: .5rem 1.5rem; background: var(--blue); color: #fff; text-decoration: none; font-weight: 700; border-radius: .3rem; }
+.btn:hover { background: var(--ink); color: #fff; } .btn--line { background: #fff; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.photo img { height: min(34rem, 60svh); object-position: 50% 45%; }
+h2 { font-weight: 700; font-size: clamp(1.9rem, 4.2vw, 3.2rem); line-height: 1.12; letter-spacing: -.015em; margin-bottom: 2rem; }
+.serv .wrap, .prep .wrap, .place .wrap { padding-top: clamp(3.5rem, 8vw, 6.5rem); padding-bottom: clamp(3.5rem, 8vw, 6.5rem); }
+.serv li { display: grid; grid-template-columns: 1fr 1.25fr; gap: .5rem 2.5rem; padding: 1.5rem 0; border-top: 2px solid var(--blue); } .serv li:last-child { border-bottom: 2px solid var(--blue); }
+h3 { font-weight: 700; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.25; }
+.serv p { color: var(--grey); max-width: 46ch; }
+.prep { background: var(--bone); }
+.prep .in { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2.5rem; } .prep .in li { padding-bottom: .75rem; } .prep .in strong { display: block; }
+.prep .acts { margin-top: 1.75rem; }
+.place .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem clamp(1.5rem, 5vw, 4rem); align-items: center; } .place img { height: auto; aspect-ratio: 4/3; border-radius: .3rem; } .place h2 { margin-bottom: 1.25rem; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: .7rem 1.5rem; margin-bottom: 1.75rem; } dt { color: var(--grey); } dd { margin: 0; font-weight: 600; }
+@media (max-width: 52rem) {
+  .serv li, .prep .in, .place .wrap { grid-template-columns: 1fr; }
+  #spine { left: .35rem; } section > .wrap { padding-left: calc(var(--rail) + .1rem); }
+  .photo img { height: 17rem; } dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: .7rem; }
+}
+</style>
+</head>
+<body>
+<div class="draft"><div class="wrap"><strong>Սա կայքի առաջարկ է, ոչ թե կենտրոնի պաշտոնական կայքը։</strong> Լուսանկարները Yandex Maps-ից են։</div></div>
+<header class="top"><div class="wrap"><a class="name" href="#main">Կինեզիս<small>Բժշկական կենտրոն</small></a><a href="tel:+37411581687">011 58 16 87</a></div></header>
+<main id="main">
+  <svg id="spine" aria-hidden="true"></svg>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Կինեզիս</h1>
+      <p>Բժշկական կենտրոն Ձորափի 40/1 հասցեում։ Աշխատում ենք 2008 թվականից։</p>
+      <div class="acts"><a class="btn" href="tel:+37411581687">Զանգահարել</a><a class="btn btn--line" href="#serv">Ծառայություններ</a></div>
+    </div>
+  </section>
+  <section class="photo"><img src="photos/building.jpg" alt="Ձորափի 40/1 շենքը՝ ալիքաձև պատշգամբներով"></section>
+
+  <section class="serv" id="serv">
+    <div class="wrap">
+      <h2>Ծառայություններ</h2>
+      <ul>
+        <li><h3>Կինեզիոթերապիա</h3><p>Բուժական մարզումներ մասնագետի հսկողությամբ։ Դահլիճը փոքր է, միաժամանակ պարապում է ամենաշատը երկու հոգի։</p></li>
+        <li><h3>Մերսում</h3><p>Մերսում՝ բժշկական մոտեցմամբ։</p></li>
+        <li><h3>Օրթոպեդիա և պրոթեզավորում</h3><p>Օրթոպեդիկ սրահ և պրոթեզների պատրաստում։</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="prep">
+    <div class="wrap">
+      <h2>Ինչ ասել, երբ զանգահարեք</h2>
+      <ul class="in">
+        <li><strong>Որտեղ է ցավում</strong>Մեջք, պարանոց, ուս, ծունկ կամ այլ տեղ։</li>
+        <li><strong>Երբվանից</strong>Մի քանի օր, շաբաթ, թե ավելի երկար։</li>
+        <li><strong>Ինչ հետազոտություն ունեք</strong>ՄՌՏ, ռենտգեն կամ բժշկի եզրակացություն։</li>
+        <li><strong>Երբ կարող եք գալ</strong>Աշխատանքային օրերին կամ շաբաթ օրը։</li>
+      </ul>
+      <div class="acts"><a class="btn" href="tel:+37411581687">011 58 16 87</a><a class="btn btn--line" href="tel:+37443523588">043 52 35 88</a></div>
+    </div>
+  </section>
+
+  <section class="place" id="place">
+    <div class="wrap">
+      <div>
+        <h2>Ձորափի 40/1</h2>
+        <dl><dt>Երկուշաբթի – ուրբաթ</dt><dd>09:00–18:00</dd><dt>Շաբաթ</dt><dd>09:00–15:00</dd><dt>Մուտք</dt><dd>Շենքի սյունաշարի տակից, կապույտ-սպիտակ ցուցանակի մոտ</dd></dl>
+        <div class="acts"><a class="btn" href="https://yandex.com/maps/org/kinezis/231190352040/">Բացել քարտեզը</a><a class="btn btn--line" href="https://www.instagram.com/kinezis_medical_center">Instagram</a></div>
+      </div>
+      <img src="photos/door.jpg" alt="Կենտրոնի մուտքը՝ Կինեզիս ցուցանակով" loading="lazy">
+    </div>
+  </section>
+</main>
+<script>
+const svg = document.getElementById('spine');
+function draw() {
+  const W = svg.clientWidth, H = svg.parentNode.scrollHeight, step = Math.max(26, W * .24), w = W * .5, h = step * .68;
+  let s = '';
+  for (let y = step * .7; y < H - step * .3; y += step) {
+    const a = y / (step * 5.2), x = W / 2 + Math.sin(a) * W * .2, tilt = -Math.cos(a) * 15;
+    s += `<rect x="${(x - w / 2).toFixed(1)}" y="${(y - h / 2).toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${(h * .38).toFixed(1)}" transform="rotate(${tilt.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;
+  }
+  svg.innerHTML = s;
+}
+draw(); document.fonts.ready.then(draw); addEventListener('load', draw); addEventListener('resize', draw);
+</script>
+</body>
+</html>
